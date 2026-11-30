@@ -1,0 +1,54 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Main.java to edit this template
+ */
+package provesstring;
+
+/**
+ *
+ * @author msh6189
+ */
+public class ProvesString {
+
+    /**
+     * @param args the command line arguments
+     */
+    public static void main(String[] args) {
+       String frase1 = "Hola que tal estas";
+       String frase2 = "hola que tal estas";
+      
+       
+       //equalsIgnoreCAse
+       if (frase1.equalsIgnoreCase(frase2))
+       {
+           System.out.println("Iquales");
+       }
+       else
+       {
+           System.out.println("Diferentes.");
+       }
+       //contains
+       String frase3 = "que";
+       if (frase1.contains(frase3));
+       {
+           System.out.println("Si contains" + frase3);
+       }
+       else
+       {
+           System.out.println("No contains" + frase3);
+               }
+       if (frase1.endsWith(frase3))
+       {
+           System.out.println("frase1 termine con" + frase3);
+               }
+       else
+       {System.out.println("frase tiene" + frase1.length() +"caracteres... ");
+       frase1 = frase1.trim(); // empactos por delante y detras
+       System.out.println("frase1 tiene " + frase1.length() + "carateres... ");       }
+       
+               {
+                   
+               }
+    }
+    
+}
